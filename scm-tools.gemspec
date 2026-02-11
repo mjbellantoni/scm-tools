@@ -21,6 +21,6 @@ Gem::Specification.new do |spec|
     Dir["{lib,exe}/**/*", "LICENSE.txt", "README.md"].reject { |f| File.directory?(f) }
   end
   spec.bindir = "exe"
-  spec.executables = ["git"]
+  spec.executables = ["scm-tools-git"]
   spec.require_paths = ["lib"]
 end

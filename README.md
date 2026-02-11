@@ -22,17 +22,19 @@ Then install and create the binstub:
 
 ```bash
 bundle install
-bundle binstubs scm-tools --path bin
+bundle binstubs scm-tools --path bin --force
 ```
 
-This creates `bin/git` in your project.
+This creates `bin/scm-tools-git` in your project.
+
+**IMPORTANT:** Do NOT name the binstub `git` - this can cause recursive calls and fork storms.
 
 ## Usage
 
-Use `bin/git` instead of `git` for commits:
+Use `bin/scm-tools-git` instead of `git` for commits:
 
 ```bash
-bin/git commit -m "Fix login bug"
+bin/scm-tools-git commit -m "Fix login bug"
 ```
 
 All git commands pass through. Only `commit` commands have message validation.
@@ -40,7 +42,7 @@ All git commands pass through. Only `commit` commands have message validation.
 ## Example
 
 ```bash
-$ bin/git commit -m "This subject line is way too long and will be rejected by the validator"
+$ bin/scm-tools-git commit -m "This subject line is way too long and will be rejected by the validator"
 Commit rejected. Fix these issues:
 
   • Subject line is 73 chars (max 50): This subject line is way too long and will be rejected b...
