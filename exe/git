@@ -1,0 +1,13 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+#
+# Git wrapper that validates commit messages before passing to git:
+# - Subject line ≤50 characters
+# - Body lines ≤72 characters
+# - No branding or footers (Co-Authored-By, etc.)
+#
+
+require "scm_tools"
+
+ScmTools::GitWrapper.new(ARGV).run
