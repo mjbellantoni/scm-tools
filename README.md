@@ -7,6 +7,7 @@ A git wrapper that validates commit messages before passing them to git.
 - Subject line: max 50 characters
 - Body lines: max 72 characters (URLs and indented code exempted)
 - No branding (Co-Authored-By, Signed-off-by, Claude, Anthropic, AI, etc.)
+  - References to the `CLAUDE.md` file are allowed
 
 ## Installation
 
